@@ -10,16 +10,10 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
-      - key: DATA_DIR
-        value: /var/data
       - key: CLIENT_ORIGIN
         value: https://syncsheets-frontend.onrender.com
       - key: JWT_SECRET
         generateValue: true
-    disk:
-      name: syncsheets-data
-      mountPath: /var/data
-      sizeGB: 1
 
   - type: web
     name: syncsheets-frontend
