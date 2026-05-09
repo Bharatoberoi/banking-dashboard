@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: syncsheets-api
+    runtime: node
+    rootDir: backend
+    plan: starter
+    buildCommand: npm ci
+    startCommand: npm run seed && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /var/data
+      - key: CLIENT_ORIGIN
+        value: https://syncsheets-frontend.onrender.com
+      - key: JWT_SECRET
+        generateValue: true
+    disk:
+      name: syncsheets-data
+      mountPath: /var/data
+      sizeGB: 1
+
+  - type: web
+    name: syncsheets-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://syncsheets-api.onrender.com/api
+      - key: VITE_SOCKET_URL
+        value: https://syncsheets-api.onrender.com
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

@@ -1,0 +1,14 @@
+[
+  {
+    "id": "0eed9911-52ca-4e20-9f01-a78f896d517c",
+    "username": "admin",
+    "passwordHash": "$2b$10$7CSbb2MPLMMtGqaPrnsx7OP7Qh9tYXZU0KNX2OsnGFOQYWjjptBGu",
+    "role": "admin"
+  },
+  {
+    "id": "63f611d9-3043-428a-b47a-2196a989fb3e",
+    "username": "friend",
+    "passwordHash": "$2b$10$I127TDSL8TNRPvI.jKxxHuejoFgN82YX07K8Y6aP1YpBgfjb9iRuK",
+    "role": "editor"
+  }
+]

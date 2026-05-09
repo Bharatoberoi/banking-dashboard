@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f6f8fb;
+  color: #182230;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes rowPulse {
+  0% {
+    background-color: #dcfce7;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.row-updated {
+  animation: rowPulse 1.3s ease-out;
+}
+
+.dark body {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.dark .bg-panel,
+.dark header {
+  background: #111827;
+}
+
+.dark .bg-white {
+  background: #172033;
+}
+
+.dark .border-slate-200 {
+  border-color: #334155;
+}
+
+.dark .text-slate-950,
+.dark .text-slate-700,
+.dark .text-slate-600 {
+  color: #e2e8f0;
+}
+
+.dark .text-slate-500,
+.dark .text-slate-400 {
+  color: #94a3b8;
+}
+
+.dark .bg-slate-50,
+.dark .hover\:bg-slate-50:hover {
+  background: #1e293b;
+}
+
+.dark input,
+.dark select {
+  background: #111827;
+  color: #e2e8f0;
+}

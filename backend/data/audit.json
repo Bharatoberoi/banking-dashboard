@@ -1,0 +1,91 @@
+[
+  {
+    "id": "6e4e7832-d395-46ab-b068-63f14efab20c",
+    "user": "admin",
+    "role": "admin",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T15:06:50.256Z"
+  },
+  {
+    "id": "76f3e8db-97e7-4c1d-b0a4-323d82f7cfdc",
+    "user": "admin",
+    "role": "admin",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T14:05:05.656Z"
+  },
+  {
+    "id": "c82e5f58-7e27-489b-a0e7-ddbc84d78be2",
+    "user": "admin",
+    "role": "admin",
+    "action": "row_added",
+    "details": {
+      "id": "9ba4a0fb-4186-400c-af3a-945fe9faef8f",
+      "serviceCatalog": "test3"
+    },
+    "timestamp": "2026-05-09T12:32:21.539Z"
+  },
+  {
+    "id": "ca0dff8c-9703-41b6-8257-c8d2528c9d1c",
+    "user": "admin",
+    "role": "admin",
+    "action": "row_added",
+    "details": {
+      "id": "46c7e016-2833-441b-82d9-8fe0874fea20",
+      "serviceCatalog": "Test2"
+    },
+    "timestamp": "2026-05-09T12:31:24.918Z"
+  },
+  {
+    "id": "431cd582-f0f1-4f26-8944-6300967dd3bc",
+    "user": "friend",
+    "role": "editor",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T12:31:14.618Z"
+  },
+  {
+    "id": "9bddb8fb-cc0a-4c00-8abf-9b1721db5285",
+    "user": "admin",
+    "role": "admin",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T12:31:02.307Z"
+  },
+  {
+    "id": "9a01e769-5cc0-4f16-991a-ff43c7aa83dc",
+    "user": "friend",
+    "role": "editor",
+    "action": "user_registered",
+    "details": {},
+    "timestamp": "2026-05-09T12:29:07.022Z"
+  },
+  {
+    "id": "a881517e-6a6d-44fb-99fb-fe2c71a795e5",
+    "user": "admin",
+    "role": "admin",
+    "action": "row_added",
+    "details": {
+      "id": "e141d353-18f2-4a16-9007-3ed0ee4b385e",
+      "serviceCatalog": "Test"
+    },
+    "timestamp": "2026-05-09T12:27:36.532Z"
+  },
+  {
+    "id": "37d94dfd-6451-4735-a013-8355b7e2dd61",
+    "user": "admin",
+    "role": "admin",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T12:22:53.291Z"
+  },
+  {
+    "id": "70717b79-a684-4eb9-b97b-af3e59f0b301",
+    "user": "admin",
+    "role": "admin",
+    "action": "user_login",
+    "details": {},
+    "timestamp": "2026-05-09T12:21:44.768Z"
+  }
+]
